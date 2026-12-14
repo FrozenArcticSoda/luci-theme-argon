@@ -5953,6 +5953,8 @@ pre.command-output {
   white-space: normal;
 }
 [data-page^="admin-services-openclash"] {
+  /* Keep text on accent backgrounds readable in light mode */
+  --accent-text: var(--text-on-accent);
   --oc-accent: var(--primary);
   --oc-accent-hover: var(--accent-fill);
   --oc-accent-strong: var(--accent-fill);
